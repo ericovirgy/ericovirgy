@@ -1,4 +1,4 @@
-# Érico Virgy
+# Erico Virgy
 
 AI Automation & Security Engineer based in Portugal. I build autonomous AI agents, security guardrails, governance frameworks, and audit automation tools designed for high-assurance execution.
 
